@@ -1,0 +1,7 @@
+# Stock Portfolio Tracker - CodeAlpha Internship
+# Python Version
+Python>=3.10
+
+# External Dependencies
+# This project uses only Python built-in libraries.
+# No additional packages are required.
